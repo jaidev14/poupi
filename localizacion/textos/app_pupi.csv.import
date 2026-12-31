@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://svo2hj72h6sy"
+
+[deps]
+
+files=["res://localizacion/textos/app_pupi.es.translation", "res://localizacion/textos/app_pupi.en.translation", "res://localizacion/textos/app_pupi.it.translation"]
+
+source_file="res://localizacion/textos/app_pupi.csv"
+dest_files=["res://localizacion/textos/app_pupi.es.translation", "res://localizacion/textos/app_pupi.en.translation", "res://localizacion/textos/app_pupi.it.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

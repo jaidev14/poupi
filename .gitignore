@@ -1,0 +1,27 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/builds
+
+# Godot editor crash-recovery autosave artifacts
+*.tscn*.tmp
+*.tres*.tmp
+
+# Visual Studio IDE cache
+.vs/
+
+# Secrets - never commit these
+keys
+keys.pub
+*.jks
+*.keystore
+export_credentials.cfg
+
+# Copias temporales (recarga de GDExtension, Office, editores)
+~*
+*.TMP
+*~
+
+# Traducciones compiladas: Godot las genera al importar los CSV de localizacion/
+# (versionar solo los .csv y sus .csv.import)
+/localizacion/**/*.translation

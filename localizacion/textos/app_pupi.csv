@@ -1,0 +1,126 @@
+﻿keys,_grupo,es,en,it,_notas
+pupi_nevera,pupi,Nevera,Fridge,Frigo,Botón de la barra
+pupi_armario,pupi,Armario,Wardrobe,Armadio,Botón de la barra
+pupi_nevera_pista,pupi,Arrastra la comida a su boca,Drag the food to the mouth,Trascina il cibo alla bocca,Arriba del panel de la nevera
+pupi_pelucas,pupi,Pelucas,Wigs,Parrucche,Pestaña del armario
+pupi_trajes,pupi,Trajes,Outfits,Vestiti,Pestaña del armario
+pupi_personaje,pupi,Personaje,Character,Personaggio,Pestaña del armario
+pupi_comida_cereales,pupi,Cereales,Cereal,Cereali,"Nombre corto, cabe en una casilla"
+pupi_comida_pulpo,pupi,Pulpo,Octopus,Polpo,"Nombre corto, cabe en una casilla"
+pupi_comida_donut,pupi,Dónut,Donut,Ciambella,"Nombre corto, cabe en una casilla"
+pupi_comida_champan,pupi,Champán,Champagne,Spumante,"Nombre corto, cabe en una casilla"
+pupi_comida_energetica,pupi,Energética,Energy,Energetico,"Bebida energética. Nombre corto, cabe en una casilla"
+pupi_comida_macarron,pupi,Macarrón,Macaroni,Maccherone,"Nombre corto, cabe en una casilla"
+pupi_comida_caracol,pupi,Caracol,Snail,Lumaca,"Nombre corto, cabe en una casilla"
+pupi_comida_napolitana,pupi,Napolitana,Cream bun,Napoletana,"Napolitana de crema. Nombre corto, cabe en una casilla"
+pupi_comida_fracking,pupi,Fracking,Fracking,Fracking,"El pozo de petróleo. Nombre corto, cabe en una casilla"
+pupi_queja_hambre,pupi,¡Tengo hambre!,I'm hungry!,Ho fame!,Bocadillo con el hambre baja
+pupi_queja_salud,pupi,Me encuentro fatal...,I feel awful...,Sto malissimo...,Bocadillo con la salud baja
+pupi_queja_felicidad,pupi,Hazme caso...,Pay attention to me...,Dammi retta...,Bocadillo con la felicidad baja
+pupi_queja_energia,pupi,No puedo más...,I'm exhausted...,Non ce la faccio più...,Bocadillo con la energía baja
+pupi_limpia,pupi,¡Qué gustito!,That feels so good!,Che goduria!,Bocadillo al dejarla limpia del todo tras enjabonarla
+pupi_queja_limpieza,pupi,Huelo a choto...,I smell funky...,Puzzo...,Bocadillo con la limpieza baja
+pupi_manguera,pupi,Manguera,Hose,Canna,Debajo de la manguera en la ducha
+pupi_jabon,pupi,Jabón,Soap,Sapone,Debajo de la esponja en la ducha
+pupi_comida_piti,pupi,"Piti","Fag","Paglia",App Pupi
+pupi_tienda,pupi,"Tienda","Shop","Negozio",App Pupi
+pupi_lampara,pupi,"Lámpara","Lamp","Lampada",App Pupi
+pupi_juegos,pupi,"Juegos","Games","Giochi",App Pupi
+pupi_pelota,pupi,"Pelota","Ball","Palla",App Pupi
+pupi_botiquin,pupi,"Botiquín","Medicine","Farmacia",App Pupi
+pupi_llena,pupi,"¡Estoy llena!","I'm full!","Sono piena!",App Pupi
+pupi_cansada,pupi,"Estoy agotada... llévame a dormir","I'm exhausted... put me to bed","Sono esausta... mettimi a letto",App Pupi
+pupi_dormida,pupi,"Zzz...","Zzz...","Zzz...",App Pupi
+pupi_despierta,pupi,"¡Buenos días!","Good morning!","Buongiorno!",App Pupi
+pupi_fumar,pupi,"Ahhh, qué gustito...","Ahhh, that's the stuff...","Ahhh, che bontà...",App Pupi
+pupi_tos,pupi,"*cof, cof*","*cough, cough*","*coff, coff*",App Pupi
+pupi_nivel,pupi,"¡Nivel %d!","Level %d!","Livello %d!",App Pupi (respetar los %d / %s)
+pupi_nivel_xp,pupi,"Nivel %d · %d/%d XP","Level %d · %d/%d XP","Livello %d · %d/%d XP",App Pupi (respetar los %d / %s)
+pupi_mas_monedas,pupi,"+%d monedas","+%d coins","+%d monete",App Pupi (respetar los %d / %s)
+pupi_crece,pupi,"¡Estoy creciendo!","I'm growing!","Sto crescendo!",App Pupi
+pupi_cuarto_cocina,pupi,Cocina,Kitchen,Cucina,"Nombre de la habitación, entre las flechas de arriba"
+pupi_cuarto_bano,pupi,Baño,Bathroom,Bagno,"Nombre de la habitación, entre las flechas de arriba"
+pupi_cuarto_dormitorio,pupi,Dormitorio,Bedroom,Camera,"Nombre de la habitación, entre las flechas de arriba"
+pupi_cuarto_juegos,pupi,Sala de juegos,Game room,Sala giochi,"Nombre de la habitación, entre las flechas de arriba"
+pupi_cuarto_laboratorio,pupi,Laboratorio,Lab,Laboratorio,"Nombre de la habitación, entre las flechas de arriba"
+pupi_ayuda_cocina,pupi,"Arrastra la comida a su boca. Si se acaba, cómprala en la tienda.","Drag food to the mouth. Buy more in the shop.","Trascina il cibo alla bocca. Compralo nel negozio.",Bocadillo del botón ? en esa habitación
+pupi_ayuda_bano,pupi,"Frótala con el jabón y aclárala con la manguera.","Scrub with the soap and rinse with the hose.","Strofina col sapone e sciacqua con la canna.",Bocadillo del botón ? en esa habitación
+pupi_ayuda_dormitorio,pupi,"Apaga la lámpara para que duerma y recupere energía.","Turn off the lamp so she sleeps and gets energy back.","Spegni la lampada per farla dormire.",Bocadillo del botón ? en esa habitación
+pupi_ayuda_juegos,pupi,"Juega para ganar monedas o lanza la pelota.","Play games to earn coins or throw the ball.","Gioca per guadagnare monete o lancia la palla.",Bocadillo del botón ? en esa habitación
+pupi_ayuda_laboratorio,pupi,"Dale pociones: curan, dan energía o la hacen crecer.","Give potions: they heal, energize or make her grow.","Dai pozioni: curano, danno energia o la fanno crescere.",Bocadillo del botón ? en esa habitación
+pupi_pocion_salud,pupi,Chupito,Shot,Shottino,"Nombre corto de poción, cabe en una casilla"
+pupi_pocion_energia,pupi,Monster,Monster,Monster,"Nombre corto de poción, cabe en una casilla"
+pupi_pocion_alegria,pupi,Champán,Champagne,Spumante,"Nombre corto de poción, cabe en una casilla"
+pupi_pocion_saciante,pupi,Roncola,Rum & Coke,Rum e cola,"Nombre corto de poción, cabe en una casilla"
+pupi_pocion_crece,pupi,Jeringa,Syringe,Siringa,"Nombre corto de poción, cabe en una casilla"
+pupi_pocion_dyc,pupi,"DYC","DYC","DYC","Whisky DYC (marca). Nombre corto de poción, cabe en una casilla"
+pupi_fondo_lunares_rosa,pupi,"Lunares","Dots","Pois",Nombre corto del fondo en la tienda
+pupi_fondo_azulejos,pupi,"Azulejos","Tiles","Piastrelle",Nombre corto del fondo en la tienda
+pupi_fondo_rayas_lila,pupi,"Rayas","Stripes","Righe",Nombre corto del fondo en la tienda
+pupi_fondo_zigzag_azul,pupi,"Zigzag","Zigzag","Zigzag",Nombre corto del fondo en la tienda
+pupi_fondo_rombos_menta,pupi,"Rombos","Diamonds","Rombi",Nombre corto del fondo en la tienda
+pupi_fondo_espiral_fucsia,pupi,"Espiral","Spiral","Spirale",Nombre corto del fondo en la tienda
+pupi_fondo_mosaico,pupi,"Mosaico","Mosaic","Mosaico",Nombre corto del fondo en la tienda
+pupi_fondo_ondas_mar,pupi,"Olas","Waves","Onde",Nombre corto del fondo en la tienda
+pupi_fondo_cuadros_lima,pupi,"Cuadros","Checks","Quadri",Nombre corto del fondo en la tienda
+pupi_fondo_lunares_noche,pupi,"Noche","Night","Notte",Nombre corto del fondo en la tienda
+pupi_fondo_arcoiris,pupi,"Arcoíris","Rainbow","Arcobaleno",Nombre corto del fondo en la tienda
+pupi_fondo_rombos_oro,pupi,"Oro","Gold","Oro",Nombre corto del fondo en la tienda
+pupi_tienda_titulo,pupi,"Tienda","Shop","Negozio",Tienda de Pupi
+pupi_tienda_comida,pupi,"Comida","Food","Cibo",Tienda de Pupi
+pupi_tienda_pociones,pupi,"Pociones","Potions","Pozioni",Tienda de Pupi
+pupi_tienda_pelucas,pupi,"Pelucas","Wigs","Parrucche",Tienda de Pupi
+pupi_tienda_trajes,pupi,"Trajes","Outfits","Vestiti",Tienda de Pupi
+pupi_ropa_ana,pupi,"Ana","Ana","Ana",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_ru1,pupi,"Ru Poul","Ru Poul","Ru Poul",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_ru2,pupi,"Ru Poul II","Ru Poul II","Ru Poul II",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_puton,pupi,"Putón","Whore","Sgualdrina",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_katia,pupi,"Katia","Katia","Katia",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_trixxie,pupi,"Trixxie","Trixxie","Trixxie",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_tamara,pupi,"Tamara","Tamara","Tamara",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_bianca,pupi,"Bianca","Bianca","Bianca",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_marcus,pupi,"Marcus","Marcus","Marcus",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_denebola,pupi,"Denebola","Denebola","Denebola",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_tiroles,pupi,"Tirolés","Tyrolean","Tirolese",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_caudilla,pupi,"Caudilla","Caudilla","Caudilla",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_hamilton,pupi,"Hamilton","Hamilton","Hamilton",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_pink,pupi,"Diamond","Diamond","Diamond",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_rosalia,pupi,"Rosalía","Rosalía","Rosalía",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_angelita,pupi,"Angelita","Angelita","Angelita",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_lanina,pupi,"La Niña","La Niña","La Niña",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_ropa_mesias,pupi,"Mesías","Mesías","Mesías",Nombre de la peluca/traje en la tienda de Pupi (corto: una línea en la carta)
+pupi_tienda_fondos,pupi,"Fondos","Walls","Sfondi",Tienda de Pupi
+pupi_tienda_sin_monedas,pupi,"¡No te llega!","Not enough coins!","Non bastano!",Tienda de Pupi
+pupi_tienda_tuyo,pupi,"Tuyo","Owned","Tuo",Tienda de Pupi
+pupi_tienda_puesto,pupi,"Puesto","In use","In uso",Tienda de Pupi
+pupi_tienda_nivel,pupi,"Nivel %d","Level %d","Livello %d",Tienda de Pupi (respetar los %d / %s)
+pupi_tienda_fondo_para,pupi,"Para: %s","For: %s","Per: %s",Tienda de Pupi (respetar los %d / %s)
+pupi_nevera_vacia,pupi,"¡No queda nada! Ve a la tienda","Nothing left! Go to the shop","Non c'è niente! Vai al negozio",Panel vacío de la nevera / botiquín
+pupi_botiquin_vacio,pupi,"No hay pociones. Ve a la tienda","No potions. Go to the shop","Niente pozioni. Vai al negozio",Panel vacío de la nevera / botiquín
+pupi_juegos_titulo,pupi,"Elige juego","Pick a game","Scegli un gioco",Minijuegos de Pupi
+pupi_juego_atrapa,pupi,"Atrapa","Catch","Acchiappa",Minijuegos de Pupi
+pupi_juego_salta,pupi,"Salta nubes","Cloud jump","Salta nuvole",Minijuegos de Pupi
+pupi_juego_memoria,pupi,"Memoria","Memory","Memoria",Minijuegos de Pupi
+pupi_juego_conecta,pupi,"Conecta","Connect","Collega",Minijuegos de Pupi
+pupi_juego_ayuda_atrapa,pupi,"Mueve a Pupi y atrapa la comida. ¡Ni una bomba!","Move her and catch the food. No bombs!","Muovila e prendi il cibo. Niente bombe!",Minijuegos de Pupi
+pupi_juego_ayuda_salta,pupi,"Mueve el dedo (o inclina el móvil) para saltar de nube en nube","Move your finger (or tilt) to jump cloud to cloud","Muovi il dito (o inclina) per saltare di nuvola in nuvola",Minijuegos de Pupi
+pupi_juego_ayuda_memoria,pupi,"Encuentra las parejas","Find the pairs","Trova le coppie",Minijuegos de Pupi
+pupi_juego_ayuda_conecta,pupi,"Une cada pareja de colores y llena todo el tablero","Join each color pair and fill the whole board","Unisci le coppie e riempi tutta la griglia",Minijuegos de Pupi
+pupi_juego_record,pupi,"Récord: %d","Best: %d","Record: %d",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_puntos,pupi,"Puntos: %d","Score: %d","Punti: %d",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_fallos,pupi,"Fallos: %d/%d","Missed: %d/%d","Mancati: %d/%d",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_movimientos,pupi,"Movimientos: %d","Moves: %d","Mosse: %d",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_nivel,pupi,"Nivel %d","Level %d","Livello %d",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_puntos_meta,pupi,"Puntos: %d/%d","Score: %d/%d","Punti: %d/%d",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_objetivo,pupi,"Objetivo: %d puntos","Goal: %d points","Obiettivo: %d punti",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_sube_nivel,pupi,"¡Pasas al nivel %d!","On to level %d!","Passi al livello %d!",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_movimientos_limite,pupi,"Movimientos: %d/%d","Moves: %d/%d","Mosse: %d/%d",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_tiempo,pupi,"%d s","%d s","%d s",Minijuegos de Pupi (respetar los %d / %s)
+pupi_juego_fin,pupi,"¡Fin!","Game over!","Fine!",Minijuegos de Pupi
+pupi_juego_bien,pupi,"¡Muy bien!","Well done!","Bravissima!",Minijuegos de Pupi
+pupi_juego_nuevo_record,pupi,"¡Récord nuevo!","New record!","Nuovo record!",Minijuegos de Pupi
+pupi_juego_otra,pupi,"Otra vez","Again","Ancora",Minijuegos de Pupi
+pupi_juego_siguiente,pupi,"Siguiente","Next","Avanti",Minijuegos de Pupi
+pupi_juego_salir,pupi,"Salir","Exit","Esci",Minijuegos de Pupi
+pupi_juego_empezar,pupi,"¡A jugar!","Play!","Gioca!",Minijuegos de Pupi
+pupi_bug_grito,pupi,"¡¡Caracoles, que me voy de verbenaaa!!","Holy snails, I'm off to the party!!","Lumache, vado alla sagraaa!!",Lo que grita Pupi saliendo volando del móvil al bugearse (caracol con el putón verbenero puesto)
